@@ -1,0 +1,1 @@
+ZIP entpacken. Alle Dateien in das Hauptverzeichnis eines GitHub-Repositories hochladen. Settings > Pages > Deploy from a branch > main > / (root) > Save. Die veröffentlichte HTTPS-Adresse in Chrome öffnen und über das Menü die App installieren. Offline nach erfolgreichem Erstaufruf. Daten bleiben lokal im Browser; keine Synchronisierung.
